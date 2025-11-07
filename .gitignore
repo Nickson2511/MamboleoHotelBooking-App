@@ -1,0 +1,32 @@
+# === Node / React ===
+mamboleo-frontend/node_modules/
+mamboleo-frontend/build/
+mamboleo-frontend/.env
+mamboleo-frontend/.DS_Store
+mamboleo-frontend/.eslintcache
+
+# === Java / Spring Boot ===
+mamboleo-backend/target/
+mamboleo-backend/.idea/
+mamboleo-backend/.classpath
+mamboleo-backend/.project
+mamboleo-backend/.settings/
+mamboleo-backend/.vscode/
+mamboleo-backend/*.log
+mamboleo-backend/.env
+mamboleo-backend/application.properties  
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# === Logs ===
+*.log
+
+# === Misc ===
+.env
